@@ -1,14 +1,14 @@
-## ThreadPoolExecutor
+## 📌 ThreadPoolExecutor
 작업(Runnable)을 받아 큐에 쌓아 두고, 정해진 수의 스레드가 꺼내서 실행하는 실행기입니다.  
 스레드를 몇 개까지 만들지, 큐를 얼마나 둘지, 넘치면 어떻게 할지를 직접 정할 수 있습니다.
 
-## 사용 이유
+## 📌 사용 이유
 공식 문서에서 스레드 풀이 두 가지 문제를 해결한다고 설명합니다.
 
 - 성능: 작업마다 드는 호출 비용이 줄어서, 비동기 작업이 아주 많을 때 보통 성능이 좋아집니다. **작업마다 스레드를 새로 만들지 않고 재사용**하기 때문입니다.
 - 자원 관리: 여러 작업을 실행하며 쓰는 스레드 같은 자원에 상한을 두고 관리하는 수단이 됩니다.
 
-## 생성자의 7가지 설정 값
+## 📌 생성자의 7가지 설정 값
 ```java
 new ThreadPoolExecutor(corePoolSize, maximumPoolSize, keepAliveTime, unit,workQueue, threadFactory, handler)
 ```
@@ -20,7 +20,7 @@ new ThreadPoolExecutor(corePoolSize, maximumPoolSize, keepAliveTime, unit,workQu
 - `threadFactory`: 새 스레드를 만들 때 쓰는 팩토리 (이름, 데몬 여부 등 지정)
 - `handler`: 스레드 수와 큐의 용량이 한계에 도달해 막혔을 때 쓰는 처리기
 
-## 작업이 들어오면 어떤 순서로 처리되는가?
+## 📌 작업이 들어오면 어떤 순서로 처리되는가?
 
 <p align="center">
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/d375df21-c67c-4854-9195-9062f413f2b0" />
@@ -35,7 +35,7 @@ new ThreadPoolExecutor(corePoolSize, maximumPoolSize, keepAliveTime, unit,workQu
 core가 다 차면 max까지 스레드가 늘어나지 않고 **큐가 먼저 차게** 됩니다.  
 core 이상 max 미만일 때는 큐가 꽉 찬 경우에만 새 스레드를 만듭니다. 그래서 큐가 무제한이면 큐가 절대 차지 않으니 스레드는 core개수 이상으로 절대 늘지 않습니다.  
 
-## 큐 전략 3가지
+## 📌 큐 전략 3가지
 
 | 전략 | 큐 예시 | 특징 | 위험 |
 |---|---|---|---|
@@ -45,7 +45,7 @@ core 이상 max 미만일 때는 큐가 꽉 찬 경우에만 새 스레드를 �
 
 큰 큐 + 작은 풀은 CPU와 컨텍스트 스위칭 비용을 줄이지만 처리량이 낮아질 수 있고, 작은 큐 + 큰 풀은 CPU를 바쁘게 쓰지만 스케줄링 비용이 커질 수 있습니다.
 
-## 거부 정책 4가지
+## 📌 거부 정책 4가지
 스레드와 큐가 모두 꽉 찼거나, 실행기가 이미 종료된 상태에서 작업이 들어오면 거부됩니다.
 
 | 정책 | 동작 |

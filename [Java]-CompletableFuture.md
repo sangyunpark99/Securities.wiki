@@ -87,12 +87,33 @@ stage.thenApply(x -> square(x))           // 값을 받아 새 값을 만듦
 
 이 섹션은 공식 문서 내용이 아니라 **프로젝트의 설계 판단**입니다.
 
+```java
+    public CompletableFuture<List<TradeEvent>> submit(OrderCommand orderCommand) {
+        CompletableFuture<List<TradeEvent>> result = new CompletableFuture<>();
+
+        try {
+            executor.execute(() -> {
+                try {
+                    OrderBook book = books.computeIfAbsent(orderCommand.stockCode(), code -> new OrderBook());
+                    result.complete(book.order(orderCommand));
+                } catch (Exception e) {
+                    result.completeExceptionally(e);
+                }
+            });
+        } catch (RejectedExecutionException e) {
+            result.completeExceptionally(e);
+        }
+
+        return result;
+    }
+```
+
 1. **비동기 결과 전달 (`new CompletableFuture<>()`)**: 요청 스레드가 워커 큐에 주문을 넣고, 매칭 결과를 기다리지 않고 즉시 결과 핸들을 반환받기 위해 사용.
 2. **결과/예외 완료 (`complete` / `completeExceptionally`)**
    - 매칭 성공 → **워커 스레드**가 `complete`로 체결 결과를 채움
    - 매칭 중 예외 → **워커 스레드**가 `completeExceptionally`로 실패 처리
    - 큐 포화로 거부(Load Shedding) → `execute()`가 던진 `RejectedExecutionException`을 **요청 스레드**가 `completeExceptionally`로 즉시 실패 처리 (워커는 이 주문을 받지 못함)
-3. **스레드 격리 (`thenAcceptAsync` + 전용 Executor)**: non-async 후속 작업은 완료시키는 스레드(= 워커 스레드)에서 실행될 수 있으므로, 후속 처리를 별도 스레드 풀로 분리. *(결과를 받는 쪽에서 적용)*
+3. **스레드 격리 (`thenAcceptAsync` + 전용 Executor)**: non-async 후속 작업은 완료시키는 스레드(= 워커 스레드)에서 실행될 수 있으므로, 후속 처리를 별도 스레드 풀로 분리. (결과를 받는 쪽에서 적용)
 4. **타임아웃 방어 (`orTimeout`)**: 워커 장애나 극심한 지연 시 요청 스레드가 무한 대기하지 않도록 제한 시간 설정.
    - `CompletableFuture`는 자신을 완료시키는 계산을 직접 제어하지 않으므로, 타임아웃이 나도 **워커 큐에 들어간 주문은 그대로 남아 이후 체결될 수 있음**.
 

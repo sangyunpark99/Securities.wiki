@@ -6,11 +6,7 @@
 
 ### 📊 성능 테스트 & 튜닝 리포트
 
-###🔗 프로젝트 진행하면서 쌓은 지식###
-
-<details open>
-<summary>📦 자료구조</summary>
-
-- [TreeMap](https://github.com/sangyunpark99/Securities/wiki/TreeMap)
+### 📚 기술 노트
+- [[자료구조] TreeMap](https://github.com/sangyunpark99/Securities/wiki/TreeMap)
 
 </details>

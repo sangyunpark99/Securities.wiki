@@ -37,3 +37,14 @@ Red-Black 트리는 노드에 빨간색과 검정색 속성을 부여해 스스�
 
 키를 비교할 필요 없이 트리 높이만큼 이동하므로 $O(log N)$입니다.  
 앞에서 본 것처럼 Red-Black 트리가 높이를 낮게 유지해 주기 때문에 데이터가 순서대로 들어와도 최우선 호가 조회는 항상 빠릅니다.
+
+
+## 출처
+---
+
+## 📎 출처
+
+- [TreeMap - Java SE 21 API](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/TreeMap.html)
+- [NavigableMap - Java SE 21 API](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/NavigableMap.html)
+- [OpenJDK 21 TreeMap.java](https://github.com/openjdk/jdk21u/blob/master/src/java.base/share/classes/java/util/TreeMap.java)
+- [dev.java - Keeping Keys Sorted with SortedMap and NavigableMap](https://dev.java/learn/api/collections-framework/sorted-maps/)

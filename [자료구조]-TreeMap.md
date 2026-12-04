@@ -1,5 +1,6 @@
 ## 📌 TreeMap
 - **Red-Black 트리** 기반의 `NavigableMap`의 구현체입니다.  
+- 이진 탐색 트리이므로 **왼쪽 서브트리 < 부모 < 오른쪽 서브트리** 규칙으로 배치됩니다.
 - 키의 자연 순서 또는 생성할 때 넘긴 Comparator 기준으로 항상 정렬된 상태를 유지합니다.
 - `containsKey`, `get`, `put`, `remove`에 대해 $O(log N)$을 보장합니다.
 

@@ -44,4 +44,3 @@ Red-Black 트리는 노드에 빨간색과 검정색 속성을 부여해 스스�
 - [TreeMap - Java SE 21 API](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/TreeMap.html)
 - [NavigableMap - Java SE 21 API](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/NavigableMap.html)
 - [OpenJDK 21 TreeMap.java](https://github.com/openjdk/jdk21u/blob/master/src/java.base/share/classes/java/util/TreeMap.java)
-- [dev.java - Keeping Keys Sorted with SortedMap and NavigableMap](https://dev.java/learn/api/collections-framework/sorted-maps/)

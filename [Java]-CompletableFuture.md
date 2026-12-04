@@ -93,7 +93,7 @@ stage.thenApply(x -> square(x))           // 값을 받아 새 값을 만듦
    - 매칭 중 예외 → **워커 스레드**가 `completeExceptionally`로 실패 처리
    - 큐 포화로 거부(Load Shedding) → `execute()`가 던진 `RejectedExecutionException`을 **요청 스레드**가 `completeExceptionally`로 즉시 실패 처리 (워커는 이 주문을 받지 못함)
 3. **스레드 격리 (`thenAcceptAsync` + 전용 Executor)**: non-async 후속 작업은 완료시키는 스레드(= 워커 스레드)에서 실행될 수 있으므로, 후속 처리를 별도 스레드 풀로 분리. *(결과를 받는 쪽에서 적용)*
-4. **타임아웃 방어 (`orTimeout`)**: 워커 장애나 극심한 지연 시 요청 스레드가 무한 대기하지 않도록 제한 시간 설정. *(결과를 받는 쪽에서 적용)*
+4. **타임아웃 방어 (`orTimeout`)**: 워커 장애나 극심한 지연 시 요청 스레드가 무한 대기하지 않도록 제한 시간 설정.
    - ⚠️ `CompletableFuture`는 자신을 완료시키는 계산을 직접 제어하지 않으므로, 타임아웃이 나도 **워커 큐에 들어간 주문은 그대로 남아 이후 체결될 수 있음**.
 
 ## 📎 출처

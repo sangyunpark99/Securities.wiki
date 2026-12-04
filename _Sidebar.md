@@ -6,7 +6,7 @@
 ### 🔥 트러블슈팅 & 장애 복구
 
 ### 📊 성능 테스트 & 튜닝 리포트
-
+- [Tail Latency](https://github.com/sangyunpark99/Securities/wiki/Tail-Latency)
 ### 📚 기술 노트
 - [[자료구조] TreeMap](https://github.com/sangyunpark99/Securities/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5D-TreeMap)
 - [[CS] CPU 캐시와 메모리 계층](https://github.com/sangyunpark99/Securities/wiki/%5BCS%5D-CPU-%EC%BA%90%EC%8B%9C%EC%99%80-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B3%84%EC%B8%B5)

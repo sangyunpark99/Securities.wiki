@@ -95,3 +95,9 @@ new ThreadPoolExecutor(1, 1, 0L, TimeUnit.MILLISECONDS,
 | `ArrayBlockingQueue` | 크기 제한 큐 → 주문이 몰려도 메모리가 무한히 늘지 않음 |
 | `AbortPolicy` | 큐가 차면 주문 거부. `CallerRunsPolicy`를 쓰면 요청 스레드(Tomcat)가 매칭을 실행해 **스레드 한정이 깨짐** |
 | `newSingleThreadExecutor()`를 쓰지 않은 이유 | 무제한 큐라서 주문 폭주 시 메모리가 고갈될 수 있음 |
+
+
+## 📎 출처
+- [ThreadPoolExecutor (Java SE 21)](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/ThreadPoolExecutor.html) — 생성자 인자, 작업 처리 규칙, 큐 전략, 거부 정책, 스레드 생성과 정리
+- [ExecutorService (Java SE 21)](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/ExecutorService.html) — `shutdown`, `awaitTermination`
+- [Executors (Java SE 21)](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/Executors.html) — `newSingleThreadExecutor`의 무제한 큐

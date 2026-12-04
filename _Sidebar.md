@@ -8,6 +8,6 @@
 ### 📊 성능 테스트 & 튜닝 리포트
 
 ### 📚 기술 노트
-- [[자료구조] TreeMap](https://github.com/sangyunpark99/Securities/wiki/TreeMap)
+- [[자료구조] TreeMap](https://github.com/sangyunpark99/Securities/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5D-TreeMap)
 
 </details>

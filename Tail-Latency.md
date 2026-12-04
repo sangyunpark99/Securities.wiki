@@ -36,7 +36,7 @@
 | GC | Java 기본 컬렉션의 오토박싱·객체 생성으로 인한 GC 부하를 부하 테스트에서 측정 후 개선 예정 |
 | 큐 대기 / I/O | 매칭 스레드에서 디스크·네트워크 I/O를 배제하고, 체결 이벤트 발행은 별도 비동기 스레드로 위임 |
 
----
+
 
 ## 📎 출처
 - [Jeffrey Dean, Luiz André Barroso, The Tail at Scale (Communications of the ACM, 2013)](https://cacm.acm.org/research/the-tail-at-scale/) — Tail latency의 중요성, 꼬리 지연의 원인(공유 자원 경합, GC, 큐 대기)

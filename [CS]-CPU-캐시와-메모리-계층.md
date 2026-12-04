@@ -39,3 +39,9 @@ CPU의 연산 속도와 메인 메모리(RAM)의 읽기 속도 간에는 극심�
 |---|---|
 | **동일 가격대 큐로 `ArrayDeque` 선택** | 내부가 연속된 배열 구조라 공간 지역성이 높고, `LinkedList`처럼 힙 여기저기에 흩어진 `Node` 객체를 생성하지 않아 캐시 효율과 GC 모두에 유리합니다. |
 | **종목별 싱글 스레드 이벤트 루프** | 한 종목의 호가창(`OrderBook`)은 오직 **전담 스레드 1개**만 접근합니다. 멀티 코어 간 락 경합으로 인한 캐시 무효화(Cache Invalidation)와 컨텍스트 스위칭 비용을 줄여 캐시 효율을 높입니다. |
+
+---
+
+## 📎 출처
+- [Ulrich Drepper, What Every Programmer Should Know About Memory — Part 2: CPU caches (LWN, 2007)](https://lwn.net/Articles/252125/) — 캐시가 필요한 이유, SRAM/DRAM, L1/L2/L3 계층, 64바이트 캐시 라인, 시간·공간 지역성
+- [Arm Learning Paths — About memory latency](https://learn.arm.com/learning-paths/cross-platform/memory-latency/what-is-latency/) — L1 ~0.5ns / L2 ~7ns / 메인 메모리 ~100ns 접근 시간

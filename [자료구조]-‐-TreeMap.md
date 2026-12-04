@@ -1,7 +1,7 @@
 ## # TreeMap
 - **Red-Black 트리** 기반의 `NavigableMap`의 구현체입니다.  
 - 키의 자연 순서 또는 생성할 때 넘긴 Comparator 기준으로 항상 정렬된 상태를 유지합니다.
-- `cointainsKey`, `get`, `put`, `remove`에 대해 $O(log N)$을 보장합니다.
+- `containsKey`, `get`, `put`, `remove`에 대해 $O(log N)$을 보장합니다.
 
 <p align="center">
  <img width="100" height="220" alt="image" src="https://github.com/user-attachments/assets/16b58f21-c2cd-49b1-88a0-2a58f607b197" />  

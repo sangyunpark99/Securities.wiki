@@ -10,4 +10,5 @@
 ### 📚 기술 노트
 - [[자료구조] TreeMap](https://github.com/sangyunpark99/Securities/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5D-TreeMap)
 
-</details>
+### 📈 용어 노트
+- [[증권 용어] 지정가 & 시장가](https://github.com/sangyunpark99/Securities/wiki/%5B%EC%A6%9D%EA%B6%8C-%EC%9A%A9%EC%96%B4%5D-%EC%8B%9C%EC%9E%A5%EA%B0%80-&-%EC%A7%80%EC%A0%95%EA%B0%80)

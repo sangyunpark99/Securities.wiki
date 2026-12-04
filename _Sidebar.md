@@ -2,6 +2,7 @@
 
 ### 🧭 아키텍처 의사결정 기록
 - [[매칭 엔진] 호가창 자료구조와 스레드 모델 설계](https://github.com/sangyunpark99/Securities/wiki/%5B%EB%A7%A4%EC%B9%AD-%EC%97%94%EC%A7%84%5D-%ED%98%B8%EA%B0%80%EC%B0%BD-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%EC%99%80-%EC%8A%A4%EB%A0%88%EB%93%9C-%EB%AA%A8%EB%8D%B8-%EC%84%A4%EA%B3%84)
+- [[매칭 엔진] 주문 라우팅과 매칭 워커 구조](https://github.com/sangyunpark99/Securities/wiki/%5B%EB%A7%A4%EC%B9%AD-%EC%97%94%EC%A7%84%5D-%EC%A3%BC%EB%AC%B8-%EB%9D%BC%EC%9A%B0%ED%8C%85%EA%B3%BC-%EB%A7%A4%EC%B9%AD-%EC%9B%8C%EC%BB%A4-%EA%B5%AC%EC%A1%B0)
 
 ### 🔥 트러블슈팅 & 장애 복구
 

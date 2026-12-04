@@ -94,3 +94,9 @@ Drepper의 측정 결과 (작업 데이터 크기를 늘려가며 원소당 비�
 | `LinkedList` 탈락 | 노드가 힙에 흩어져 있어 다음 노드로 이동할 때마다 캐시 미스 가능성 |
 | 종목별 단일 스레드 이벤트 루프 | 한 종목의 OrderBook을 한 코어만 다루므로 코어 간 캐시 라인 이동(RFO)이 없음 |
 | `TreeMap` 호가 정렬 | 노드 기반이라 탐색 시 포인터를 따라 이동 → 가격대가 많아지면 캐시 미스가 늘 수 있음 |
+
+## 📎 출처
+- [Ulrich Drepper, What Every Programmer Should Know About Memory — Part 2: CPU caches (LWN, 2007)](https://lwn.net/Articles/252125/) — 캐시가 필요한 이유, 계층 구조, 캐시 라인, 지역성, 연관도, 쓰기 정책, MESI, 측정 결과
+- [Arm Learning Paths — About memory latency](https://learn.arm.com/learning-paths/cross-platform/memory-latency/what-is-latency/) — 메모리 지연 시간의 자릿수
+- [OpenJDK JEP 142 — Reduce Cache Contention on Specified Fields](https://openjdk.org/jeps/142) — False sharing과 패딩
+- [Intel 64 and IA-32 Architectures Optimization Reference Manual Vol.2](https://cdrdv2-public.intel.com/930022/356477-051-optimization-reference-manual-vol2.pdf) — 최신 CPU별 캐시 구조와 수치

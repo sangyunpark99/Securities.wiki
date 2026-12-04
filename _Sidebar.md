@@ -1,7 +1,7 @@
 ### 🏠 프로젝트 개요
 
 ### 🧭 아키텍처 의사결정 기록
-- [[매칭 엔진] 호가창 자료구조 결정](https://github.com/sangyunpark99/Securities/wiki/%ED%98%B8%EA%B0%80%EC%B0%BD-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0-%EA%B2%B0%EC%A0%95)
+- [[매칭 엔진] 호가창 자료구조 결정](https://github.com/sangyunpark99/Securities/wiki/%5B%EB%A7%A4%EC%B9%AD-%EC%97%94%EC%A7%84%5D-%ED%98%B8%EA%B0%80%EC%B0%BD-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0-%EA%B2%B0%EC%A0%95)
 
 ### 🔥 트러블슈팅 & 장애 복구
 

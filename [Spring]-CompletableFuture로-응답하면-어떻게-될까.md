@@ -17,7 +17,7 @@ Spring MVC는 컨트롤러가 반환한 `CompletableFuture`를 **비동기 요�
 1. Tomcat 스레드: 컨트롤러가 `route()`를 호출하고, 비어 있는 `CompletableFuture`를 반환
 2. Tomcat 스레드: Spring MVC가 `request.startAsync()` 호출
 3. Tomcat 스레드: `DispatcherServlet`과 필터가 요청 처리 스레드에서 빠져나감. **응답은 열린 상태로 유지**
-4. Worker 스레드: 매칭 후 `completer(체결 결과) 호출`
+4. Worker 스레드: 매칭 후 `complete(체결 결과) 호출`
 5. Spring MVC가 요청을 서블릿 컨테이너로 다시 보냄(dispatch)
 6. Tomcat 스레드: `DispatcherServlet`이 다시 호출되어, 체결 결과를 반환값으로 처리를 이어감 → JSON 응답
 

@@ -14,5 +14,6 @@
 - [[Java] ThreadPoolExecutor](https://github.com/sangyunpark99/Securities/wiki/%5BJava%5D-ThreadPoolExecutor)
 - [[Java] CompletableFuture](https://github.com/sangyunpark99/Securities/wiki/%5BJava%5D-CompletableFuture)
 - [[Spring] CompletableFuture로 응답 시 요청 흐름](https://github.com/sangyunpark99/Securities/wiki/%5BSpring%5D-CompletableFuture-%EC%9D%91%EB%8B%B5%EC%8B%9C-%EC%9A%94%EC%B2%AD-%ED%9D%90%EB%A6%84)
+- [[Spring] ProblemDetail](https://github.com/sangyunpark99/Securities/wiki/%5BSpring%5D-ProblemDetail)
 ### 📈 용어 노트
 - [[증권 용어] 지정가 & 시장가](https://github.com/sangyunpark99/Securities/wiki/%5B%EC%A6%9D%EA%B6%8C-%EC%9A%A9%EC%96%B4%5D-%EC%8B%9C%EC%9E%A5%EA%B0%80-&-%EC%A7%80%EC%A0%95%EA%B0%80)

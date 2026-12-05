@@ -42,7 +42,7 @@ private static ProblemDetail rejected() {
 | 워커 큐에서 주문 거부 (`RejectedExecutionException`) | 429 | `OrderExceptionHandler` |
 | 매칭 중 예외 | 500 | `OrderExceptionHandler` |
 
-### 왜 ProblemDetail을 썼나 (설계 판단)
+### 왜 ProblemDetail을 썼나
 - **에러 응답 형식을 하나로 맞추기 위해서입니다.** `ResponseEntityExceptionHandler`를 상속했으므로 400 응답은 이미 `ProblemDetail` 형식으로 나갑니다. 429·500만 다른 형식을 쓰면 같은 API에서 에러 형식이 두 가지가 됩니다.
 - `ProblemDetail`만 반환하면 상태 코드까지 정해지므로 코드가 짧습니다.
 

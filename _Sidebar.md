@@ -5,7 +5,7 @@
 - [[매칭 엔진] 주문 라우팅과 매칭 워커 구조](https://github.com/sangyunpark99/Securities/wiki/%5B%EB%A7%A4%EC%B9%AD-%EC%97%94%EC%A7%84%5D-%EC%A3%BC%EB%AC%B8-%EB%9D%BC%EC%9A%B0%ED%8C%85%EA%B3%BC-%EB%A7%A4%EC%B9%AD-%EC%9B%8C%EC%BB%A4-%EA%B5%AC%EC%A1%B0)
 
 ### 🔥 트러블슈팅 & 장애 복구
-- [주문 흐름 동시성 문제 해결](https://github.com/sangyunpark99/Securities/wiki/%EC%A3%BC%EB%AC%B8-%ED%9D%90%EB%A6%84%EC%9D%98-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%EA%B8%B0)
+- [주문 흐름 동시성 문제 해결기](https://github.com/sangyunpark99/Securities/wiki/%EC%A3%BC%EB%AC%B8-%ED%9D%90%EB%A6%84%EC%9D%98-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%EA%B8%B0)
 
 ### 📊 성능 테스트 & 튜닝 리포트
 ### 📚 기술 노트

@@ -9,6 +9,8 @@
 - [주문 흐름 동시성 문제 해결기](https://github.com/sangyunpark99/Securities/wiki/%EC%A3%BC%EB%AC%B8-%ED%9D%90%EB%A6%84%EC%9D%98-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%EA%B8%B0)
 
 ### 📊 성능 테스트 & 튜닝 리포트
+- [기준선 부하 테스트 (10 → 80) 측정 결과](https://github.com/sangyunpark99/Securities/wiki/%EC%A3%BC%EB%AC%B8-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC:-%EC%B4%88%EB%8B%B9-10-%E2%86%92-80%EA%B1%B4)
+
 ### 📚 기술 노트
 - [[자료구조] TreeMap](https://github.com/sangyunpark99/Securities/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5D-TreeMap)
 - [[CS] CPU 캐시와 메모리 계층](https://github.com/sangyunpark99/Securities/wiki/%5BCS%5D-CPU-%EC%BA%90%EC%8B%9C%EC%99%80-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B3%84%EC%B8%B5)

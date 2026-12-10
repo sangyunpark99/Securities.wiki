@@ -10,7 +10,7 @@
 
 ### 📊 성능 테스트 & 튜닝 리포트
 - [기준선 부하 테스트 (10 → 80) 측정 결과](https://github.com/sangyunpark99/Securities/wiki/%EC%A3%BC%EB%AC%B8-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC:-%EC%B4%88%EB%8B%B9-10-%E2%86%92-80%EA%B1%B4)
-- [체결되는 순간 다음 주문이 409가 나는 문제](https://github.com/sangyunpark99/Securities/wiki/%EC%B2%B4%EA%B2%B0%EB%90%98%EB%8A%94-%EC%88%9C%EA%B0%84-%EB%8B%A4%EC%9D%8C-%EC%A3%BC%EB%AC%B8%EC%9D%B4-409%EB%A1%9C-%EA%B1%B0%EC%A0%88%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+- [체결되는 순간 다음 주문이 409로 거절되는 문제](https://github.com/sangyunpark99/Securities/wiki/%EC%B2%B4%EA%B2%B0%EB%90%98%EB%8A%94-%EC%88%9C%EA%B0%84-%EB%8B%A4%EC%9D%8C-%EC%A3%BC%EB%AC%B8%EC%9D%B4-409%EB%A1%9C-%EA%B1%B0%EC%A0%88%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 
 ### 📚 기술 노트
 - [[자료구조] TreeMap](https://github.com/sangyunpark99/Securities/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5D-TreeMap)

@@ -12,6 +12,7 @@
 ### 📊 성능 테스트 & 튜닝 리포트
 - [주문 기준선 부하 테스트 (10 → 80) 측정 결과](https://github.com/sangyunpark99/Securities/wiki/%EC%A3%BC%EB%AC%B8-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC:-%EC%B4%88%EB%8B%B9-10-%E2%86%92-80%EA%B1%B4)
 - [주문 부하 테스트 (80 → 240) 측정 결과](https://github.com/sangyunpark99/Securities/wiki/%EC%A3%BC%EB%AC%B8-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8:-%EC%B4%88%EB%8B%B9-80-%E2%86%92-240%EA%B1%B4)
+- [DB 인스턴스 분리 후 초당 240건 다시 측정하기](https://github.com/sangyunpark99/Securities/wiki/DB-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%B6%84%EB%A6%AC-%ED%9B%84-%EC%B4%88%EB%8B%B9-240%EA%B1%B4-%EB%8B%A4%EC%8B%9C-%EC%B8%A1%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ### 📚 개념
 - [[자료구조] TreeMap](https://github.com/sangyunpark99/Securities/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5D-TreeMap)

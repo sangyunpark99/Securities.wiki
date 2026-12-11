@@ -70,7 +70,18 @@
 
 ## 그룹 커밋
 
+`fsync()` 는 커밋 하나만 디스크에 보내는 것이 아니라, **그 파일에 지금까지 쓴 내용 전부** 를 보낸다. 그래서 여러 커밋이 기록을 써둔 뒤에 `fsync()` 를 한 번만 하면 모두 함께 저장된다. 이것을 **그룹 커밋** 이라고 한다.
+
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/ba242d69-b58c-405f-b732-9dbb0629f373" />
+
+그룹 커밋은 따로 실행되는 단계가 아니다. 리두 로그를 처리하는 구조가 커밋이 저절로 묶이도록 만들어져 있다.
+
+- **`fsync()` 는 그 지점까지 전부를 저장한다** : 220까지 `fsync()` 하면 220 앞의 기록도 모두 디스크에 들어간다.
+- **커밋은 `fsync()` 가 아니라 위치를 기다린다** : 자기 `fsync()` 를 기다리지 않고, 디스크에 저장된 위치가 자기 기록의 끝(LSN)에 닿기를 기다린다. 그래서 다른 커밋이 일으킨 `fsync()` 로도 내 커밋이 끝날 수 있다.
+
+커밋마다 자기가 `fsync()` 를 하고 끝나야 다음 커밋이 진행되는 구조였다면, 커밋 수만큼 `fsync()` 를 했을 것이다.
+
+### MySQL 8.0의 리두 로그 스레드
 
 MySQL 8.0부터는 커밋 스레드가 직접 `fsync()` 를 하지 않고, 전용 스레드가 나눠서 맡는다.
 
@@ -79,9 +90,9 @@ MySQL 8.0부터는 커밋 스레드가 직접 `fsync()` 를 하지 않고, 전�
 1. **커밋 스레드** : 자기 기록을 로그 버퍼에 붙이고, 기록이 끝나는 위치(LSN)까지 디스크에 저장되기를 기다린다.
 2. **log writer 스레드** : 로그 버퍼의 내용을 OS 버퍼로 복사한다. `fsync()` 는 하지 않는다.
 3. **log flusher 스레드** : `fsync()` 를 하고, 디스크까지 저장된 위치(`flushed_to_disk_lsn`)를 갱신한다.
-4. **깨우기** : `flushed_to_disk_lsn` 이 자기 LSN 이상이 된 커밋들을 한꺼번에 깨운다.
+4. **깨우기** : 커밋 스레드는 `fsync()` 가 언제 끝나는지 알 수 없어서 잠들어 기다린다. `fsync()` 가 끝나면 `flushed_to_disk_lsn` 이 자기 LSN 이상이 된 커밋들을 한꺼번에 깨운다. 깨어난 커밋은 그제서야 성공을 응답한다.
 
-`fsync()` 한 번에 약 1ms가 걸리는 동안에도 커밋은 계속 로그 버퍼에 쌓인다. 다음 `fsync()` 는 그동안 쌓인 기록을 한 번에 디스크로 보낸다. 누가 일부러 묶는 것이 아니라, `fsync()` 가 느린 동안 커밋이 모이면서 자연스럽게 묶인다.
+`fsync()` 한 번에 약 1ms가 걸리는 동안에도 커밋은 계속 로그 버퍼에 쌓인다. 다음 `fsync()` 는 그동안 쌓인 기록을 한 번에 디스크로 보낸다. 누가 일부러 묶는 것이 아니라, `fsync()` 가 느린 동안 커밋이 모이면서 자연스럽게 묶인다. 그래서 동시 커밋이 많을수록 더 많이 묶인다.
 
 ## 더 자세히
 
@@ -89,4 +100,5 @@ MySQL 8.0부터는 커밋 스레드가 직접 `fsync()` 를 하지 않고, 전�
 - [MySQL 8.4: Log Buffer](https://dev.mysql.com/doc/refman/8.4/en/innodb-redo-log-buffer.html)
 - [MySQL 8.4: Optimizing InnoDB Transaction Management](https://dev.mysql.com/doc/refman/8.4/en/optimizing-innodb-transaction-management.html)
 - [MySQL 8.4: Optimizing InnoDB Redo Logging](https://dev.mysql.com/doc/refman/8.4/en/optimizing-innodb-logging.html)
+- [MySQL 8.4 소스 문서: Background redo log threads](https://dev.mysql.com/doc/dev/mysql-server/8.4.9/PAGE_INNODB_REDO_LOG_THREADS.html)
 - Real MySQL 8.0 1권 4장 InnoDB 스토리지 엔진 아키텍처

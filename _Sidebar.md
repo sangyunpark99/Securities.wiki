@@ -16,12 +16,13 @@
 ### 📚 개념
 - [[자료구조] TreeMap](https://github.com/sangyunpark99/Securities/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5D-TreeMap)
 - [[CS] CPU 캐시와 메모리 계층](https://github.com/sangyunpark99/Securities/wiki/%5BCS%5D-CPU-%EC%BA%90%EC%8B%9C%EC%99%80-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B3%84%EC%B8%B5)
+- [[CS] CPU iowait](https://github.com/sangyunpark99/Securities/wiki/iowait)
 - [[Java] ThreadPoolExecutor](https://github.com/sangyunpark99/Securities/wiki/%5BJava%5D-ThreadPoolExecutor)
 - [[Java] CompletableFuture](https://github.com/sangyunpark99/Securities/wiki/%5BJava%5D-CompletableFuture)
 - [[Spring] CompletableFuture로 응답 시 요청 흐름](https://github.com/sangyunpark99/Securities/wiki/%5BSpring%5D-CompletableFuture-%EC%9D%91%EB%8B%B5%EC%8B%9C-%EC%9A%94%EC%B2%AD-%ED%9D%90%EB%A6%84)
 - [[Spring] ProblemDetail](https://github.com/sangyunpark99/Securities/wiki/%5BSpring%5D-ProblemDetail)
 - [[MySQL] Lost Update와 낙관적 락](https://github.com/sangyunpark99/Securities/wiki/%5BDB%5D-Lost-Update%EC%99%80-%EB%82%99%EA%B4%80%EC%A0%81-%EB%9D%BD)
+- [[MySQL] Redo Log & Group Commit](https://github.com/sangyunpark99/Securities/wiki/%5BMySQL%5D-%EB%A6%AC%EB%91%90-%EB%A1%9C%EA%B7%B8-&-%EA%B7%B8%EB%A3%B9-%EC%BB%A4%EB%B0%8B)
 - [[성능] Tail Latency](https://github.com/sangyunpark99/Securities/wiki/Tail-Latency)
-- [[CS] CPU iowait](https://github.com/sangyunpark99/Securities/wiki/iowait)
 ### 📈 용어 노트
 - [[증권 용어] 지정가 & 시장가](https://github.com/sangyunpark99/Securities/wiki/%5B%EC%A6%9D%EA%B6%8C-%EC%9A%A9%EC%96%B4%5D-%EC%8B%9C%EC%9E%A5%EA%B0%80-&-%EC%A7%80%EC%A0%95%EA%B0%80)

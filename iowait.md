@@ -20,12 +20,8 @@ CPU 사용률을 `100 - idle` 로 계산하면 iowait도 사용으로 함께 세
 
 1. 스케줄러가 CPU에 실행할 수 있는 다른 스레드를 올림
 2. 실행할 스레드가 하나도 없으면 CPU는 놂
+<img width="1000" height="399" alt="image" src="https://github.com/user-attachments/assets/1a700033-5141-4719-8aa9-9dad1933b87e" />
 
-```
-스레드 A : 쓰기 요청 → (디스크 응답 기다림) ........ → 다시 실행
-CPU      : A 실행 → 다른 스레드 실행 → 실행할 게 없음 → A 실행
-                    (다른 일을 함)      (놂)
-```
 
 [proc_stat(5) 매뉴얼](https://man7.org/linux/man-pages/man5/proc_stat.5.html)도 같은 말을 한다. CPU는 I/O가 끝나기를 기다리지 않고, iowait는 어떤 작업이 I/O를 기다리는 시간이며, 미처리 I/O 때문에 CPU가 유휴 상태가 되면 그 CPU에는 다른 작업이 스케줄된다.
 
@@ -57,20 +53,10 @@ CPU가 노는 시간
 
 iowait는 노는 시간 안에서만 세어진다. 그래서 **다른 스레드가 CPU를 많이 쓰면, 디스크 대기는 그대로여도 iowait가 줄어든다.**
 
-```
-CPU가 한가할 때
-[ 일함 40% ][ 놂 60% : iowait 35% + idle 25% ]
+<img width="900" height="356" alt="image" src="https://github.com/user-attachments/assets/3f97fec9-8bfc-469f-a380-22238e9f83ad" />
 
-CPU가 바쁠 때 (디스크 대기는 그대로)
-[ 일함 80%            ][ 놂 20% : iowait 20% ]
-```
 
 디스크를 기다리는 스레드는 똑같이 있는데, CPU가 놀 틈이 줄었으니 iowait로 셀 시간도 줄었다. iowait가 줄었다고 디스크가 편해진 것이 아니다.
-
-매뉴얼이 드는 이유는 이 밖에도 있다.
-
-- **멀티코어에서 CPU별로 나누기 어려움** : I/O를 기다리는 작업은 어느 CPU에서도 실행 중이 아니라서, 어느 CPU의 iowait로 셀지 정하기 어렵다.
-- **값이 줄어들 수 있음** : 누적값인데도 특정 조건에서 감소할 수 있다.
 
 ## 디스크를 보려면
 
